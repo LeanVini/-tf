@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Usuários</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    h1 { color: #333; }
+    ul { list-style: none; padding: 0; }
+    li { background: #f4f4f4; margin: 5px 0; padding: 10px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Bem-vindo, <%= currentUser.name %>!</h1>
+  <p>Você está logado como: <%= currentUser.email %></p>
+
+  <h2>Lista de Usuários</h2>
+  <ul>
+    <% for (const user of users) { %>
+      <li>
+        <strong>Nome:</strong> <%= user.name %><br>
+        <strong>Email:</strong> <%= user.email %>
+      </li>
+    <% } %>
+  </ul>
+</body>
+</html>
